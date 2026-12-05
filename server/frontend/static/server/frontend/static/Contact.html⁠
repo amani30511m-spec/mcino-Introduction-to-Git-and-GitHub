@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Best Cars Dealership</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturquoise; height: 1in;">
+    <div class="container-fluid">
+      <h2 style="padding-right: 5%;">Dealerships</h2>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarText">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" style="font-size: larger;" aria-current="page" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" style="font-size: larger;" href="/about">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" style="font-size: larger;" href="/contact">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="card" style="width: 80%; margin: auto; margin-top: 5%; padding: 2%;">
+    <div style="text-align: center; margin-bottom: 3%;">
+      <h1>Contact Us</h1>
+      <p>Have questions about a vehicle, financing, or service? Reach out to our team using the details below.</p>
+    </div>
+
+    <div style="display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; gap: 2%;">
+      <div style="width: 48%;">
+        <img class="img-fluid rounded" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80" alt="Dealership Showroom">
+      </div>
+
+      <div style="width: 48%; padding: 1%;">
+        <h4>Customer Support & Sales</h4>
+        <p><strong>Address:</strong> 1200 Wilshire Blvd, Los Angeles, CA 90017</p>
+        <p><strong>Phone:</strong> +1 (800) 555-0199</p>
+        <p><strong>Email:</strong> support@bestcars.com</p>
+        <p><strong>Sales Inquiries:</strong> sales@bestcars.com</p>
+        <p><strong>Public Relations & Media:</strong> pr@bestcars.com</p>
+        <p><strong>Business Hours:</strong> Mon – Sat: 8:00 AM – 8:00 PM | Sun: 10:00 AM – 6:00 PM</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
